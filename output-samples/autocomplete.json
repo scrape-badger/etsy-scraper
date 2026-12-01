@@ -1,0 +1,129 @@
+{
+  "query": "ceramic",
+  "suggestions": [
+    "ceramic mug",
+    "ceramic wall art",
+    "ceramic travel mug",
+    "ceramic vase",
+    "ceramic bowl",
+    "ceramic gifts",
+    "ceramic art",
+    "ceramic ornament",
+    "ceramic candle holder",
+    "ceramic coffee mug",
+    "ceramic table lamp",
+    "ceramic lamp",
+    "ceramic sculpture",
+    "ceramic wall hanging",
+    "ceramic plant pot",
+    "ceramic wall decor",
+    "ceramic tree",
+    "ceramic ornament personalized",
+    "ceramic mug handmade",
+    "<span class=\"copy-text\">find shop names containing </span><span class=\"normal shop-suggestion-item\">ceramic</span>"
+  ],
+  "results": [
+    {
+      "query": "ceramic mug",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic wall art",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic travel mug",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic vase",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic bowl",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic gifts",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic art",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic ornament",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic candle holder",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic coffee mug",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic table lamp",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic lamp",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic sculpture",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic wall hanging",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic plant pot",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic wall decor",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic tree",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic ornament personalized",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "ceramic mug handmade",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
+      "query": "<span class=\"copy-text\">find shop names containing </span><span class=\"normal shop-suggestion-item\">ceramic</span>",
+      "link": "/search/shops?search_query=ceramic",
+      "shop_suggestion_item": true,
+      "search_types": [],
+      "search_type_names": []
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "categories": [
+    {
+      "id": "jewelry",
+      "name": "Jewelry",
+      "url": "https://www.etsy.com/c/jewelry"
+    },
+    {
+      "id": "home-and-living",
+      "name": "Home & Living",
+      "url": "https://www.etsy.com/c/home-and-living"
+    },
+    {
+      "id": "art-and-collectibles",
+      "name": "Art & Collectibles",
+      "url": "https://www.etsy.com/c/art-and-collectibles"
+    },
+    {
+      "id": "clothing",
+      "name": "Clothing",
+      "url": "https://www.etsy.com/c/clothing"
+    },
+    {
+      "id": "accessories",
+      "name": "Accessories",
+      "url": "https://www.etsy.com/c/accessories"
+    },
+    {
+      "id": "bags-and-purses",
+      "name": "Bags & Purses",
+      "url": "https://www.etsy.com/c/bags-and-purses"
+    },
+    {
+      "id": "craft-supplies-and-tools",
+      "name": "Craft Supplies & Tools",
+      "url": "https://www.etsy.com/c/craft-supplies-and-tools"
+    },
+    {
+      "id": "electronics-and-accessories",
+      "name": "Electronics & Accessories",
+      "url": "https://www.etsy.com/c/electronics-and-accessories"
+    },
+    {
+      "id": "kids-and-baby",
+      "name": "Kids & Baby",
+      "url": "https://www.etsy.com/c/kids-and-baby"
+    },
+    {
+      "id": "bath-and-beauty",
+      "name": "Bath & Beauty",
+      "url": "https://www.etsy.com/c/bath-and-beauty"
+    },
+    {
+      "id": "toys-and-games",
+      "name": "Toys & Games",
+      "url": "https://www.etsy.com/c/toys-and-games"
+    },
+    {
+      "id": "books-movies-and-music",
+      "name": "Books, Movies & Music",
+      "url": "https://www.etsy.com/c/books-movies-and-music"
+    },
+    {
+      "id": "pet-supplies",
+      "name": "Pet Supplies",
+      "url": "https://www.etsy.com/c/pet-supplies"
+    },
+    {
+      "id": "paper-and-party-supplies",
+      "name": "Paper & Party Supplies",
+      "url": "https://www.etsy.com/c/paper-and-party-supplies"
+    },
+    {
+      "id": "weddings",
+      "name": "Weddings",
+      "url": "https://www.etsy.com/c/weddings"
+    },
+    {
+      "id": "shoes",
+      "name": "Shoes",
+      "url": "https://www.etsy.com/c/shoes"
+    },
+    {
+      "id": "gifts",
+      "name": "Gifts",
+      "url": "https://www.etsy.com/c/gifts"
+    }
+  ]
+}
