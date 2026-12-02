@@ -935,35 +935,9 @@
       "variations": [],
       "breadcrumbs": [],
       "videos": []
-    },
-    {
-      "listing_id": "1104772896",
-      "title": "2026 House Christmas Holiday Ornament Dated Tree pottery clay ceramics vintage",
-      "url": "https://www.etsy.com/listing/1104772896/2025-house-christmas-holiday-ornament",
-      "description": null,
-      "price": 10.0,
-      "original_price": null,
-      "currency": "USD",
-      "availability": null,
-      "quantity": null,
-      "category": null,
-      "images": [
-        "https://i.etsystatic.com/8740835/r/il/4eb011/8882730990/il_340x270.8882730990_f6ye.jpg"
-      ],
-      "image_details": [],
-      "shop_name": null,
-      "shop_id": "8740835",
-      "shop_url": null,
-      "rating": null,
-      "review_count": null,
-      "is_ad": false,
-      "shipping": null,
-      "variations": [],
-      "breadcrumbs": [],
-      "videos": []
     }
   ],
-  "total_results": 96,
+  "total_results": 94,
   "locale": {
     "language": {
       "code": "en-US",
@@ -998,6 +972,6 @@
     },
     "subdir_code": ""
   },
-  "next_page": null,
+  "next_page": 2,
   "page": 1
 }

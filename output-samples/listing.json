@@ -6,8 +6,8 @@
   "price": 34.99,
   "original_price": null,
   "currency": "USD",
-  "availability": "https://schema.org/InStock",
-  "quantity": 13,
+  "availability": "https://schema.org/LimitedAvailability",
+  "quantity": 1,
   "category": "Home & Living < Kitchen & Dining < Drink & Barware < Drinkware < Mugs",
   "images": [
     "https://i.etsystatic.com/8740835/r/il/d4f720/7239142492/il_fullxfull.7239142492_oym6.jpg",
@@ -195,13 +195,13 @@
         },
         {
           "id": "4430073712",
-          "label": "Green",
-          "disabled": false
+          "label": "Green [Sold out]",
+          "disabled": true
         },
         {
           "id": "3604882388",
-          "label": "Blue",
-          "disabled": false
+          "label": "Blue [Sold out]",
+          "disabled": true
         },
         {
           "id": "3604882390",

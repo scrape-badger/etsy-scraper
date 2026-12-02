@@ -1,6 +1,412 @@
 {
   "reviews": [
     {
+      "review_id": "5266325352",
+      "rating": 5.0,
+      "text": "Beautiful! I am a repeat customer and I recommend this shop.",
+      "author": "Ginny",
+      "author_url": "https://www.etsy.com/people/ginnypohl7?ref=l_review",
+      "created_utc": 1796083200.0,
+      "created_at": "2026-12-01T00:00:00Z",
+      "listing_id": "1816610837",
+      "listing_title": "Handmade Pottery Christmas Tree Ornament, Green",
+      "listing_url": "https://www.etsy.com/listing/1816610837/handmade-pottery-christmas-tree-ornament?ref=reviews",
+      "seller_response": null,
+      "images": [],
+      "author_avatar": "https://i.etsystatic.com/iusa/6aaee1/60947767/iusa_75x75.60947767_cb8j.jpg?version=0",
+      "translated_text": null,
+      "translation_context": {
+        "canTranslateReview": false,
+        "canTranslateResponse": false,
+        "targetLanguageCode": "en",
+        "targetLanguageName": "English"
+      },
+      "original": {
+        "transactionId": 5266325352,
+        "reviewInfo": {
+          "isRecommended": true,
+          "rating": 5,
+          "reviewDate": "Dec 1, 2026",
+          "shouldShowVariations": false,
+          "shouldShowTransactionData": true,
+          "transactionData": {
+            "listingTitle": "Handmade Pottery Christmas Tree Ornament, Green",
+            "listingUrl": "/listing/1816610837/handmade-pottery-christmas-tree-ornament?ref=reviews"
+          }
+        },
+        "buyerInfo": {
+          "name": "Ginny",
+          "isAnonymous": false,
+          "isInactive": false,
+          "profileUrl": "https://www.etsy.com/people/ginnypohl7?ref=l_review",
+          "avatarUrl": "https://i.etsystatic.com/iusa/6aaee1/60947767/iusa_75x75.60947767_cb8j.jpg?version=0"
+        },
+        "reviewContent": {
+          "appreciationPhotoUrl": null,
+          "reviewText": "Beautiful! I am a repeat customer and I recommend this shop.",
+          "emphasizedText": [],
+          "reviewTextTranslated": null,
+          "translationAttributionMessage": null
+        },
+        "sellerResponse": null,
+        "translationContext": {
+          "canTranslateReview": false,
+          "canTranslateResponse": false,
+          "targetLanguageCode": "en",
+          "targetLanguageName": "English"
+        },
+        "reviewPermalink": null
+      }
+    },
+    {
+      "review_id": "5265094453",
+      "rating": 5.0,
+      "text": "I love the winter tree series. The mug is well made and shipped fast.",
+      "author": "Ginny",
+      "author_url": "https://www.etsy.com/people/ginnypohl7?ref=l_review",
+      "created_utc": 1796083200.0,
+      "created_at": "2026-12-01T00:00:00Z",
+      "listing_id": "647501162",
+      "listing_title": "Winter Tree Ceramic Coffee Mug",
+      "listing_url": "https://www.etsy.com/listing/647501162/winter-tree-ceramic-coffee-mug?ref=reviews",
+      "seller_response": null,
+      "images": [],
+      "author_avatar": "https://i.etsystatic.com/iusa/6aaee1/60947767/iusa_75x75.60947767_cb8j.jpg?version=0",
+      "translated_text": null,
+      "translation_context": {
+        "canTranslateReview": false,
+        "canTranslateResponse": false,
+        "targetLanguageCode": "en",
+        "targetLanguageName": "English"
+      },
+      "original": {
+        "transactionId": 5265094453,
+        "reviewInfo": {
+          "isRecommended": true,
+          "rating": 5,
+          "reviewDate": "Dec 1, 2026",
+          "shouldShowVariations": false,
+          "shouldShowTransactionData": true,
+          "transactionData": {
+            "listingTitle": "Winter Tree Ceramic Coffee Mug",
+            "listingUrl": "/listing/647501162/winter-tree-ceramic-coffee-mug?ref=reviews"
+          }
+        },
+        "buyerInfo": {
+          "name": "Ginny",
+          "isAnonymous": false,
+          "isInactive": false,
+          "profileUrl": "https://www.etsy.com/people/ginnypohl7?ref=l_review",
+          "avatarUrl": "https://i.etsystatic.com/iusa/6aaee1/60947767/iusa_75x75.60947767_cb8j.jpg?version=0"
+        },
+        "reviewContent": {
+          "appreciationPhotoUrl": null,
+          "reviewText": "I love the winter tree series. The mug is well made and shipped fast.",
+          "emphasizedText": [],
+          "reviewTextTranslated": null,
+          "translationAttributionMessage": null
+        },
+        "sellerResponse": null,
+        "translationContext": {
+          "canTranslateReview": false,
+          "canTranslateResponse": false,
+          "targetLanguageCode": "en",
+          "targetLanguageName": "English"
+        },
+        "reviewPermalink": null
+      }
+    },
+    {
+      "review_id": "5310705291",
+      "rating": 5.0,
+      "text": "So beautiful and perfect for our Yule celebration table.",
+      "author": "Jana",
+      "author_url": "https://www.etsy.com/people/15udpa753pr7fr7c?ref=l_review",
+      "created_utc": 1796083200.0,
+      "created_at": "2026-12-01T00:00:00Z",
+      "listing_id": "1118718125",
+      "listing_title": "Satin White or Ocean Blue  Ceramic Brie Baker pottery baking dish with handles",
+      "listing_url": "https://www.etsy.com/listing/1118718125/satin-white-or-ocean-blue-ceramic-brie?ref=reviews",
+      "seller_response": null,
+      "images": [],
+      "author_avatar": null,
+      "translated_text": null,
+      "translation_context": {
+        "canTranslateReview": false,
+        "canTranslateResponse": false,
+        "targetLanguageCode": "en",
+        "targetLanguageName": "English"
+      },
+      "original": {
+        "transactionId": 5310705291,
+        "reviewInfo": {
+          "isRecommended": null,
+          "rating": 5,
+          "reviewDate": "Dec 1, 2026",
+          "shouldShowVariations": false,
+          "shouldShowTransactionData": true,
+          "transactionData": {
+            "listingTitle": "Satin White or Ocean Blue  Ceramic Brie Baker pottery baking dish with handles",
+            "listingUrl": "/listing/1118718125/satin-white-or-ocean-blue-ceramic-brie?ref=reviews"
+          }
+        },
+        "buyerInfo": {
+          "name": "Jana",
+          "isAnonymous": false,
+          "isInactive": false,
+          "profileUrl": "https://www.etsy.com/people/15udpa753pr7fr7c?ref=l_review",
+          "avatarUrl": null
+        },
+        "reviewContent": {
+          "appreciationPhotoUrl": null,
+          "reviewText": "So beautiful and perfect for our Yule celebration table.",
+          "emphasizedText": [],
+          "reviewTextTranslated": null,
+          "translationAttributionMessage": null
+        },
+        "sellerResponse": null,
+        "translationContext": {
+          "canTranslateReview": false,
+          "canTranslateResponse": false,
+          "targetLanguageCode": "en",
+          "targetLanguageName": "English"
+        },
+        "reviewPermalink": null
+      }
+    },
+    {
+      "review_id": "5303036596",
+      "rating": 5.0,
+      "text": "Christmas gift for my daughter. This is so cute. She’s a sunflower lover and an iced coffee lover. I’m so excited for her to get this! \nPackage arrived well padded.",
+      "author": "Julie",
+      "author_url": "https://www.etsy.com/people/julieberry03?ref=l_review",
+      "created_utc": 1796083200.0,
+      "created_at": "2026-12-01T00:00:00Z",
+      "listing_id": "4500528344",
+      "listing_title": "Ceramic Travel Mug with Straw: Ceramics Pottery Cold Coffee To Go Iced Beverage Pottery mug with Lid",
+      "listing_url": "https://www.etsy.com/listing/4500528344/ceramic-travel-mug-with-straw-ceramics?ref=reviews",
+      "seller_response": null,
+      "images": [],
+      "author_avatar": "https://i.etsystatic.com/iusa/e2db07/61238785/iusa_75x75.61238785_e45p.jpg?version=0",
+      "translated_text": null,
+      "translation_context": {
+        "canTranslateReview": false,
+        "canTranslateResponse": false,
+        "targetLanguageCode": "en",
+        "targetLanguageName": "English"
+      },
+      "original": {
+        "transactionId": 5303036596,
+        "reviewInfo": {
+          "isRecommended": true,
+          "rating": 5,
+          "reviewDate": "Dec 1, 2026",
+          "shouldShowVariations": false,
+          "shouldShowTransactionData": true,
+          "transactionData": {
+            "listingTitle": "Ceramic Travel Mug with Straw: Ceramics Pottery Cold Coffee To Go Iced Beverage Pottery mug with Lid",
+            "listingUrl": "/listing/4500528344/ceramic-travel-mug-with-straw-ceramics?ref=reviews"
+          }
+        },
+        "buyerInfo": {
+          "name": "Julie",
+          "isAnonymous": false,
+          "isInactive": false,
+          "profileUrl": "https://www.etsy.com/people/julieberry03?ref=l_review",
+          "avatarUrl": "https://i.etsystatic.com/iusa/e2db07/61238785/iusa_75x75.61238785_e45p.jpg?version=0"
+        },
+        "reviewContent": {
+          "appreciationPhotoUrl": null,
+          "reviewText": "Christmas gift for my daughter. This is so cute. She’s a sunflower lover and an iced coffee lover. I’m so excited for her to get this! \nPackage arrived well padded.",
+          "emphasizedText": [],
+          "reviewTextTranslated": null,
+          "translationAttributionMessage": null
+        },
+        "sellerResponse": null,
+        "translationContext": {
+          "canTranslateReview": false,
+          "canTranslateResponse": false,
+          "targetLanguageCode": "en",
+          "targetLanguageName": "English"
+        },
+        "reviewPermalink": null
+      }
+    },
+    {
+      "review_id": "5316114976",
+      "rating": 5.0,
+      "text": "Perfect gift! \nArrived quickly and nicely packaged.",
+      "author": "Emily",
+      "author_url": "https://www.etsy.com/people/whsoedkgtup49iqb?ref=l_review",
+      "created_utc": 1796083200.0,
+      "created_at": "2026-12-01T00:00:00Z",
+      "listing_id": "4500528344",
+      "listing_title": "Ceramic Travel Mug with Straw: Ceramics Pottery Cold Coffee To Go Iced Beverage Pottery mug with Lid",
+      "listing_url": "https://www.etsy.com/listing/4500528344/ceramic-travel-mug-with-straw-ceramics?ref=reviews",
+      "seller_response": null,
+      "images": [],
+      "author_avatar": null,
+      "translated_text": null,
+      "translation_context": {
+        "canTranslateReview": false,
+        "canTranslateResponse": false,
+        "targetLanguageCode": "en",
+        "targetLanguageName": "English"
+      },
+      "original": {
+        "transactionId": 5316114976,
+        "reviewInfo": {
+          "isRecommended": true,
+          "rating": 5,
+          "reviewDate": "Dec 1, 2026",
+          "shouldShowVariations": false,
+          "shouldShowTransactionData": true,
+          "transactionData": {
+            "listingTitle": "Ceramic Travel Mug with Straw: Ceramics Pottery Cold Coffee To Go Iced Beverage Pottery mug with Lid",
+            "listingUrl": "/listing/4500528344/ceramic-travel-mug-with-straw-ceramics?ref=reviews"
+          }
+        },
+        "buyerInfo": {
+          "name": "Emily",
+          "isAnonymous": false,
+          "isInactive": false,
+          "profileUrl": "https://www.etsy.com/people/whsoedkgtup49iqb?ref=l_review",
+          "avatarUrl": null
+        },
+        "reviewContent": {
+          "appreciationPhotoUrl": null,
+          "reviewText": "Perfect gift! \nArrived quickly and nicely packaged.",
+          "emphasizedText": [],
+          "reviewTextTranslated": null,
+          "translationAttributionMessage": null
+        },
+        "sellerResponse": null,
+        "translationContext": {
+          "canTranslateReview": false,
+          "canTranslateResponse": false,
+          "targetLanguageCode": "en",
+          "targetLanguageName": "English"
+        },
+        "reviewPermalink": null
+      }
+    },
+    {
+      "review_id": "5311078871",
+      "rating": 5.0,
+      "text": "It’s a very lovely mug! Can’t wait to give this as a Christmas gift. And, well-packaged for shipping. Thanks so much.",
+      "author": "Gina",
+      "author_url": "https://www.etsy.com/people/ggisme?ref=l_review",
+      "created_utc": 1796083200.0,
+      "created_at": "2026-12-01T00:00:00Z",
+      "listing_id": "647501162",
+      "listing_title": "Winter Tree Ceramic Coffee Mug",
+      "listing_url": "https://www.etsy.com/listing/647501162/winter-tree-ceramic-coffee-mug?ref=reviews",
+      "seller_response": null,
+      "images": [],
+      "author_avatar": null,
+      "translated_text": null,
+      "translation_context": {
+        "canTranslateReview": false,
+        "canTranslateResponse": false,
+        "targetLanguageCode": "en",
+        "targetLanguageName": "English"
+      },
+      "original": {
+        "transactionId": 5311078871,
+        "reviewInfo": {
+          "isRecommended": true,
+          "rating": 5,
+          "reviewDate": "Dec 1, 2026",
+          "shouldShowVariations": false,
+          "shouldShowTransactionData": true,
+          "transactionData": {
+            "listingTitle": "Winter Tree Ceramic Coffee Mug",
+            "listingUrl": "/listing/647501162/winter-tree-ceramic-coffee-mug?ref=reviews"
+          }
+        },
+        "buyerInfo": {
+          "name": "Gina",
+          "isAnonymous": false,
+          "isInactive": false,
+          "profileUrl": "https://www.etsy.com/people/ggisme?ref=l_review",
+          "avatarUrl": null
+        },
+        "reviewContent": {
+          "appreciationPhotoUrl": null,
+          "reviewText": "It’s a very lovely mug! Can’t wait to give this as a Christmas gift. And, well-packaged for shipping. Thanks so much.",
+          "emphasizedText": [],
+          "reviewTextTranslated": null,
+          "translationAttributionMessage": null
+        },
+        "sellerResponse": null,
+        "translationContext": {
+          "canTranslateReview": false,
+          "canTranslateResponse": false,
+          "targetLanguageCode": "en",
+          "targetLanguageName": "English"
+        },
+        "reviewPermalink": null
+      }
+    },
+    {
+      "review_id": "5313386134",
+      "rating": 5.0,
+      "text": "The mug I ordered is absolutely beautiful and arrived quickly.",
+      "author": "Christa",
+      "author_url": "https://www.etsy.com/people/rnchrista?ref=l_review",
+      "created_utc": 1796083200.0,
+      "created_at": "2026-12-01T00:00:00Z",
+      "listing_id": "666318736",
+      "listing_title": "Handmade Ceramic Coffee Mug cup thumb rest green and white pottery clay cup stonehouse pottery",
+      "listing_url": "https://www.etsy.com/listing/666318736/handmade-ceramic-coffee-mug-cup-thumb?ref=reviews",
+      "seller_response": null,
+      "images": [],
+      "author_avatar": null,
+      "translated_text": null,
+      "translation_context": {
+        "canTranslateReview": false,
+        "canTranslateResponse": false,
+        "targetLanguageCode": "en",
+        "targetLanguageName": "English"
+      },
+      "original": {
+        "transactionId": 5313386134,
+        "reviewInfo": {
+          "isRecommended": null,
+          "rating": 5,
+          "reviewDate": "Dec 1, 2026",
+          "shouldShowVariations": false,
+          "shouldShowTransactionData": true,
+          "transactionData": {
+            "listingTitle": "Handmade Ceramic Coffee Mug cup thumb rest green and white pottery clay cup stonehouse pottery",
+            "listingUrl": "/listing/666318736/handmade-ceramic-coffee-mug-cup-thumb?ref=reviews"
+          }
+        },
+        "buyerInfo": {
+          "name": "Christa",
+          "isAnonymous": false,
+          "isInactive": false,
+          "profileUrl": "https://www.etsy.com/people/rnchrista?ref=l_review",
+          "avatarUrl": null
+        },
+        "reviewContent": {
+          "appreciationPhotoUrl": null,
+          "reviewText": "The mug I ordered is absolutely beautiful and arrived quickly.",
+          "emphasizedText": [],
+          "reviewTextTranslated": null,
+          "translationAttributionMessage": null
+        },
+        "sellerResponse": null,
+        "translationContext": {
+          "canTranslateReview": false,
+          "canTranslateResponse": false,
+          "targetLanguageCode": "en",
+          "targetLanguageName": "English"
+        },
+        "reviewPermalink": null
+      }
+    },
+    {
       "review_id": "5307143690",
       "rating": 5.0,
       "text": "I love this mug!! Its perfect because I can use it all winter long and not just around holidays.  It is so pretty and light weight",
@@ -59,427 +465,19 @@
         },
         "reviewPermalink": null
       }
-    },
-    {
-      "review_id": "5305402097",
-      "rating": 5.0,
-      "text": "Perfect cozy gift for me dad! Color and quality are wonderful!",
-      "author": "Etsy buyer",
-      "author_url": "https://www.etsy.com/people/mcbb21?ref=l_review",
-      "created_utc": 1796083200.0,
-      "created_at": "2026-12-01T00:00:00Z",
-      "listing_id": "647501162",
-      "listing_title": "Winter Tree Ceramic Coffee Mug",
-      "listing_url": "https://www.etsy.com/listing/647501162/winter-tree-ceramic-coffee-mug?ref=reviews",
-      "seller_response": null,
-      "images": [],
-      "author_avatar": null,
-      "translated_text": null,
-      "translation_context": {
-        "canTranslateReview": false,
-        "canTranslateResponse": false,
-        "targetLanguageCode": "en",
-        "targetLanguageName": "English"
-      },
-      "original": {
-        "transactionId": 5305402097,
-        "reviewInfo": {
-          "isRecommended": true,
-          "rating": 5,
-          "reviewDate": "Dec 1, 2026",
-          "shouldShowVariations": false,
-          "shouldShowTransactionData": true,
-          "transactionData": {
-            "listingTitle": "Winter Tree Ceramic Coffee Mug",
-            "listingUrl": "/listing/647501162/winter-tree-ceramic-coffee-mug?ref=reviews"
-          }
-        },
-        "buyerInfo": {
-          "name": "Etsy buyer",
-          "isAnonymous": false,
-          "isInactive": false,
-          "profileUrl": "https://www.etsy.com/people/mcbb21?ref=l_review",
-          "avatarUrl": null
-        },
-        "reviewContent": {
-          "appreciationPhotoUrl": null,
-          "reviewText": "Perfect cozy gift for me dad! Color and quality are wonderful!",
-          "emphasizedText": [],
-          "reviewTextTranslated": null,
-          "translationAttributionMessage": null
-        },
-        "sellerResponse": null,
-        "translationContext": {
-          "canTranslateReview": false,
-          "canTranslateResponse": false,
-          "targetLanguageCode": "en",
-          "targetLanguageName": "English"
-        },
-        "reviewPermalink": null
-      }
-    },
-    {
-      "review_id": "5293002317",
-      "rating": 5.0,
-      "text": "One of four mugs broke in shipping. Seller immediately shipped a replacement.",
-      "author": "Etsy buyer",
-      "author_url": "https://www.etsy.com/people/pearlgraves?ref=l_review",
-      "created_utc": 1796083200.0,
-      "created_at": "2026-12-01T00:00:00Z",
-      "listing_id": "647501162",
-      "listing_title": "Winter Tree Ceramic Coffee Mug",
-      "listing_url": "https://www.etsy.com/listing/647501162/winter-tree-ceramic-coffee-mug?ref=reviews",
-      "seller_response": null,
-      "images": [],
-      "author_avatar": null,
-      "translated_text": null,
-      "translation_context": {
-        "canTranslateReview": false,
-        "canTranslateResponse": false,
-        "targetLanguageCode": "en",
-        "targetLanguageName": "English"
-      },
-      "original": {
-        "transactionId": 5293002317,
-        "reviewInfo": {
-          "isRecommended": true,
-          "rating": 5,
-          "reviewDate": "Dec 1, 2026",
-          "shouldShowVariations": false,
-          "shouldShowTransactionData": true,
-          "transactionData": {
-            "listingTitle": "Winter Tree Ceramic Coffee Mug",
-            "listingUrl": "/listing/647501162/winter-tree-ceramic-coffee-mug?ref=reviews"
-          }
-        },
-        "buyerInfo": {
-          "name": "Etsy buyer",
-          "isAnonymous": false,
-          "isInactive": false,
-          "profileUrl": "https://www.etsy.com/people/pearlgraves?ref=l_review",
-          "avatarUrl": null
-        },
-        "reviewContent": {
-          "appreciationPhotoUrl": null,
-          "reviewText": "One of four mugs broke in shipping. Seller immediately shipped a replacement.",
-          "emphasizedText": [],
-          "reviewTextTranslated": null,
-          "translationAttributionMessage": null
-        },
-        "sellerResponse": null,
-        "translationContext": {
-          "canTranslateReview": false,
-          "canTranslateResponse": false,
-          "targetLanguageCode": "en",
-          "targetLanguageName": "English"
-        },
-        "reviewPermalink": null
-      }
-    },
-    {
-      "review_id": "5300237617",
-      "rating": 5.0,
-      "text": "I ordered two 14 ounce mugs. Very well made. Beautiful color combinations. They arrived very quickly & securely packaged. I would not hesitate to order again. Thank you so much!!",
-      "author": "Linda",
-      "author_url": "https://www.etsy.com/people/t4kfru1n?ref=l_review",
-      "created_utc": 1795996800.0,
-      "created_at": "2026-11-30T00:00:00Z",
-      "listing_id": "519688604",
-      "listing_title": "Handthrown Pottery Mug",
-      "listing_url": "https://www.etsy.com/listing/519688604/handthrown-pottery-mug?ref=reviews",
-      "seller_response": null,
-      "images": [],
-      "author_avatar": null,
-      "translated_text": null,
-      "translation_context": {
-        "canTranslateReview": false,
-        "canTranslateResponse": false,
-        "targetLanguageCode": "en",
-        "targetLanguageName": "English"
-      },
-      "original": {
-        "transactionId": 5300237617,
-        "reviewInfo": {
-          "isRecommended": true,
-          "rating": 5,
-          "reviewDate": "Nov 30, 2026",
-          "shouldShowVariations": false,
-          "shouldShowTransactionData": true,
-          "transactionData": {
-            "listingTitle": "Handthrown Pottery Mug",
-            "listingUrl": "/listing/519688604/handthrown-pottery-mug?ref=reviews"
-          }
-        },
-        "buyerInfo": {
-          "name": "Linda",
-          "isAnonymous": false,
-          "isInactive": false,
-          "profileUrl": "https://www.etsy.com/people/t4kfru1n?ref=l_review",
-          "avatarUrl": null
-        },
-        "reviewContent": {
-          "appreciationPhotoUrl": null,
-          "reviewText": "I ordered two 14 ounce mugs. Very well made. Beautiful color combinations. They arrived very quickly & securely packaged. I would not hesitate to order again. Thank you so much!!",
-          "emphasizedText": [],
-          "reviewTextTranslated": null,
-          "translationAttributionMessage": null
-        },
-        "sellerResponse": null,
-        "translationContext": {
-          "canTranslateReview": false,
-          "canTranslateResponse": false,
-          "targetLanguageCode": "en",
-          "targetLanguageName": "English"
-        },
-        "reviewPermalink": null
-      }
-    },
-    {
-      "review_id": "5299895965",
-      "rating": 5.0,
-      "text": "Great mugs, my family especially loved the thumb rest!",
-      "author": "rachel",
-      "author_url": "https://www.etsy.com/people/jsh28u4t7r2hi52b?ref=l_review",
-      "created_utc": 1795996800.0,
-      "created_at": "2026-11-30T00:00:00Z",
-      "listing_id": "519688604",
-      "listing_title": "Handthrown Pottery Mug",
-      "listing_url": "https://www.etsy.com/listing/519688604/handthrown-pottery-mug?ref=reviews",
-      "seller_response": null,
-      "images": [],
-      "author_avatar": "https://i.etsystatic.com/iusa/6f2fa2/112035377/iusa_75x75.112035377_b0lp.jpg?version=0",
-      "translated_text": null,
-      "translation_context": {
-        "canTranslateReview": false,
-        "canTranslateResponse": false,
-        "targetLanguageCode": "en",
-        "targetLanguageName": "English"
-      },
-      "original": {
-        "transactionId": 5299895965,
-        "reviewInfo": {
-          "isRecommended": true,
-          "rating": 5,
-          "reviewDate": "Nov 30, 2026",
-          "shouldShowVariations": false,
-          "shouldShowTransactionData": true,
-          "transactionData": {
-            "listingTitle": "Handthrown Pottery Mug",
-            "listingUrl": "/listing/519688604/handthrown-pottery-mug?ref=reviews"
-          }
-        },
-        "buyerInfo": {
-          "name": "rachel",
-          "isAnonymous": false,
-          "isInactive": false,
-          "profileUrl": "https://www.etsy.com/people/jsh28u4t7r2hi52b?ref=l_review",
-          "avatarUrl": "https://i.etsystatic.com/iusa/6f2fa2/112035377/iusa_75x75.112035377_b0lp.jpg?version=0"
-        },
-        "reviewContent": {
-          "appreciationPhotoUrl": null,
-          "reviewText": "Great mugs, my family especially loved the thumb rest!",
-          "emphasizedText": [],
-          "reviewTextTranslated": null,
-          "translationAttributionMessage": null
-        },
-        "sellerResponse": null,
-        "translationContext": {
-          "canTranslateReview": false,
-          "canTranslateResponse": false,
-          "targetLanguageCode": "en",
-          "targetLanguageName": "English"
-        },
-        "reviewPermalink": null
-      }
-    },
-    {
-      "review_id": "5315543103",
-      "rating": 5.0,
-      "text": "This mug is even more beautiful in person!  I LOVE the thumb rest and the handle is so comfortable!\nIf you are someone that appreciates high quality, handmade products, this shop is for you!",
-      "author": "Jodi",
-      "author_url": "https://www.etsy.com/people/jodimizak?ref=l_review",
-      "created_utc": 1795996800.0,
-      "created_at": "2026-11-30T00:00:00Z",
-      "listing_id": "1463868138",
-      "listing_title": "14 oz Glazed Ceramic Coffee mug",
-      "listing_url": "https://www.etsy.com/listing/1463868138/14-oz-glazed-ceramic-coffee-mug?ref=reviews",
-      "seller_response": null,
-      "images": [],
-      "author_avatar": null,
-      "translated_text": null,
-      "translation_context": {
-        "canTranslateReview": false,
-        "canTranslateResponse": false,
-        "targetLanguageCode": "en",
-        "targetLanguageName": "English"
-      },
-      "original": {
-        "transactionId": 5315543103,
-        "reviewInfo": {
-          "isRecommended": true,
-          "rating": 5,
-          "reviewDate": "Nov 30, 2026",
-          "shouldShowVariations": false,
-          "shouldShowTransactionData": true,
-          "transactionData": {
-            "listingTitle": "14 oz Glazed Ceramic Coffee mug",
-            "listingUrl": "/listing/1463868138/14-oz-glazed-ceramic-coffee-mug?ref=reviews"
-          }
-        },
-        "buyerInfo": {
-          "name": "Jodi",
-          "isAnonymous": false,
-          "isInactive": false,
-          "profileUrl": "https://www.etsy.com/people/jodimizak?ref=l_review",
-          "avatarUrl": null
-        },
-        "reviewContent": {
-          "appreciationPhotoUrl": null,
-          "reviewText": "This mug is even more beautiful in person!  I LOVE the thumb rest and the handle is so comfortable!\nIf you are someone that appreciates high quality, handmade products, this shop is for you!",
-          "emphasizedText": [],
-          "reviewTextTranslated": null,
-          "translationAttributionMessage": null
-        },
-        "sellerResponse": null,
-        "translationContext": {
-          "canTranslateReview": false,
-          "canTranslateResponse": false,
-          "targetLanguageCode": "en",
-          "targetLanguageName": "English"
-        },
-        "reviewPermalink": null
-      }
-    },
-    {
-      "review_id": "5295343850",
-      "rating": 5.0,
-      "text": "beautiful cookie jar, perfect holiday gift!",
-      "author": "A",
-      "author_url": "https://www.etsy.com/people/bewmom?ref=l_review",
-      "created_utc": 1795996800.0,
-      "created_at": "2026-11-30T00:00:00Z",
-      "listing_id": "4396577583",
-      "listing_title": "Hand Thrown Pottery Cookie Jar: Christmas Winter Tree Crock",
-      "listing_url": "https://www.etsy.com/listing/4396577583/hand-thrown-pottery-cookie-jar-christmas?ref=reviews",
-      "seller_response": null,
-      "images": [],
-      "author_avatar": null,
-      "translated_text": null,
-      "translation_context": {
-        "canTranslateReview": false,
-        "canTranslateResponse": false,
-        "targetLanguageCode": "en",
-        "targetLanguageName": "English"
-      },
-      "original": {
-        "transactionId": 5295343850,
-        "reviewInfo": {
-          "isRecommended": true,
-          "rating": 5,
-          "reviewDate": "Nov 30, 2026",
-          "shouldShowVariations": false,
-          "shouldShowTransactionData": true,
-          "transactionData": {
-            "listingTitle": "Hand Thrown Pottery Cookie Jar: Christmas Winter Tree Crock",
-            "listingUrl": "/listing/4396577583/hand-thrown-pottery-cookie-jar-christmas?ref=reviews"
-          }
-        },
-        "buyerInfo": {
-          "name": "A",
-          "isAnonymous": false,
-          "isInactive": false,
-          "profileUrl": "https://www.etsy.com/people/bewmom?ref=l_review",
-          "avatarUrl": null
-        },
-        "reviewContent": {
-          "appreciationPhotoUrl": null,
-          "reviewText": "beautiful cookie jar, perfect holiday gift!",
-          "emphasizedText": [],
-          "reviewTextTranslated": null,
-          "translationAttributionMessage": null
-        },
-        "sellerResponse": null,
-        "translationContext": {
-          "canTranslateReview": false,
-          "canTranslateResponse": false,
-          "targetLanguageCode": "en",
-          "targetLanguageName": "English"
-        },
-        "reviewPermalink": null
-      }
-    },
-    {
-      "review_id": "5314542401",
-      "rating": 5.0,
-      "text": "Extremely fast shipping and even more beautiful in person! I can’t wait to gift this for Christmas!",
-      "author": "Kate",
-      "author_url": "https://www.etsy.com/people/katelassen?ref=l_review",
-      "created_utc": 1795996800.0,
-      "created_at": "2026-11-30T00:00:00Z",
-      "listing_id": "647501162",
-      "listing_title": "Winter Tree Ceramic Coffee Mug",
-      "listing_url": "https://www.etsy.com/listing/647501162/winter-tree-ceramic-coffee-mug?ref=reviews",
-      "seller_response": null,
-      "images": [
-        "https://i.etsystatic.com/iap/367c65/8956034396/iap_300x300.8956034396_qoauz6j3.jpg?version=0"
-      ],
-      "author_avatar": "https://i.etsystatic.com/iusa/d9f44d/94192921/iusa_75x75.94192921_gdlp.jpg?version=0",
-      "translated_text": null,
-      "translation_context": {
-        "canTranslateReview": false,
-        "canTranslateResponse": false,
-        "targetLanguageCode": "en",
-        "targetLanguageName": "English"
-      },
-      "original": {
-        "transactionId": 5314542401,
-        "reviewInfo": {
-          "isRecommended": true,
-          "rating": 5,
-          "reviewDate": "Nov 30, 2026",
-          "shouldShowVariations": false,
-          "shouldShowTransactionData": true,
-          "transactionData": {
-            "listingTitle": "Winter Tree Ceramic Coffee Mug",
-            "listingUrl": "/listing/647501162/winter-tree-ceramic-coffee-mug?ref=reviews"
-          }
-        },
-        "buyerInfo": {
-          "name": "Kate",
-          "isAnonymous": false,
-          "isInactive": false,
-          "profileUrl": "https://www.etsy.com/people/katelassen?ref=l_review",
-          "avatarUrl": "https://i.etsystatic.com/iusa/d9f44d/94192921/iusa_75x75.94192921_gdlp.jpg?version=0"
-        },
-        "reviewContent": {
-          "appreciationPhotoUrl": "https://i.etsystatic.com/iap/367c65/8956034396/iap_300x300.8956034396_qoauz6j3.jpg?version=0",
-          "reviewText": "Extremely fast shipping and even more beautiful in person! I can’t wait to gift this for Christmas!",
-          "emphasizedText": [],
-          "reviewTextTranslated": null,
-          "translationAttributionMessage": null
-        },
-        "sellerResponse": null,
-        "translationContext": {
-          "canTranslateReview": false,
-          "canTranslateResponse": false,
-          "targetLanguageCode": "en",
-          "targetLanguageName": "English"
-        },
-        "reviewPermalink": null
-      }
     }
   ],
   "page": 1,
-  "total_results": 17179,
-  "total_pages": 2148,
+  "total_results": 17185,
+  "total_pages": 2149,
   "average_rating": 4.93,
   "rating_counts": {
-    "5": 16452,
-    "4": 491,
+    "5": 16457,
+    "4": 492,
     "3": 140,
     "2": 37,
     "1": 59,
-    "All": 17179
+    "All": 17185
   },
   "tag_filters": [],
   "shop_name": "StonehousePotteryOH"

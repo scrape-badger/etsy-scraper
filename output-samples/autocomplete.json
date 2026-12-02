@@ -10,16 +10,16 @@
     "ceramic art",
     "ceramic ornament",
     "ceramic candle holder",
-    "ceramic coffee mug",
+    "ceramic decor",
     "ceramic table lamp",
-    "ceramic lamp",
+    "ceramic coffee mug",
     "ceramic sculpture",
     "ceramic wall hanging",
+    "ceramic lamp",
     "ceramic plant pot",
     "ceramic wall decor",
-    "ceramic tree",
-    "ceramic ornament personalized",
     "ceramic mug handmade",
+    "ceramic ornament personalized",
     "<span class=\"copy-text\">find shop names containing </span><span class=\"normal shop-suggestion-item\">ceramic</span>"
   ],
   "results": [
@@ -69,7 +69,7 @@
       "search_type_names": []
     },
     {
-      "query": "ceramic coffee mug",
+      "query": "ceramic decor",
       "search_types": [],
       "search_type_names": []
     },
@@ -79,7 +79,7 @@
       "search_type_names": []
     },
     {
-      "query": "ceramic lamp",
+      "query": "ceramic coffee mug",
       "search_types": [],
       "search_type_names": []
     },
@@ -94,6 +94,11 @@
       "search_type_names": []
     },
     {
+      "query": "ceramic lamp",
+      "search_types": [],
+      "search_type_names": []
+    },
+    {
       "query": "ceramic plant pot",
       "search_types": [],
       "search_type_names": []
@@ -104,17 +109,12 @@
       "search_type_names": []
     },
     {
-      "query": "ceramic tree",
+      "query": "ceramic mug handmade",
       "search_types": [],
       "search_type_names": []
     },
     {
       "query": "ceramic ornament personalized",
-      "search_types": [],
-      "search_type_names": []
-    },
-    {
-      "query": "ceramic mug handmade",
       "search_types": [],
       "search_type_names": []
     },

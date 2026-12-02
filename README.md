@@ -296,7 +296,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/shop-listings.mjs) · [cURL](examples/curl/shop-listings.sh) · [Output sample](output-samples/shop-listings.json) (32 KB)
+[Node.js](examples/nodejs/shop-listings.mjs) · [cURL](examples/curl/shop-listings.sh) · [Output sample](output-samples/shop-listings.json) (31 KB)
 
 ### Get shop reviews
 
@@ -400,7 +400,7 @@ A real response from `GET /v1/etsy/search`, trimmed to the first items of each l
 ```json
 {
   "query": "ceramic mug",
-  "total_results": 1504658,
+  "total_results": 1504281,
   "items": [
     {
       "listing_id": "1510223855",
